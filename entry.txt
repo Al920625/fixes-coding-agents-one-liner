@@ -1,0 +1,1 @@
+Stop letting the agent rewrite the whole codebase to fix a typo: make it change one line, run the tests, and shut up until they pass.
